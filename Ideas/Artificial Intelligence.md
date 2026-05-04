@@ -1,0 +1,7 @@
+- Despite fears of a takeover, AI consists of algorithms that perform a certain function
+- This can include chatbots,  scheduling tools, and so on
+- The math for AI can become quite complex as engineers strive to make the models more "intelligent"
+- related: [[AI Systems]]
+- related: [[Algorithms]]
+- related: [[Automated Systems]]
+- related: [[Libraries]]

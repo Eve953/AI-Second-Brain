@@ -1,0 +1,142 @@
+{
+  "notes": {
+    "Automated Systems.md": {
+      "last_processed": "2026-05-03"
+    },
+    "Artificial Intelligence.md": {
+      "last_processed": "2026-05-03"
+    },
+    "Full-Stack Development.md": {
+      "last_processed": "2026-05-03"
+    },
+    "UI Aesthetics.md": {
+      "last_processed": "2026-05-03"
+    },
+    "Data Analysis.md": {
+      "last_processed": "2026-05-03"
+    },
+    "Note about Tech Topics.md": {
+      "last_processed": "2026-05-03"
+    },
+    "test.md": {
+      "last_processed": "2026-05-03"
+    },
+    "More Tech Topics.md": {
+      "last_processed": "2026-05-03"
+    },
+    "summary-test-note.md": {
+      "last_processed": "2026-05-03"
+    }
+  },
+  "entities": {
+    "Automated Systems": [
+      "Automated Systems.md",
+      "Artificial Intelligence.md",
+      "Full-Stack Development.md",
+      "UI Aesthetics.md",
+      "test.md"
+    ],
+    "Python": [
+      "Automated Systems.md",
+      "test.md",
+      "More Tech Topics.md"
+    ],
+    "Libraries": [
+      "Automated Systems.md",
+      "Artificial Intelligence.md",
+      "Full-Stack Development.md",
+      "UI Aesthetics.md",
+      "test.md"
+    ],
+    "AI Systems": [
+      "Automated Systems.md",
+      "Artificial Intelligence.md",
+      "Full-Stack Development.md",
+      "UI Aesthetics.md",
+      "Data Analysis.md",
+      "More Tech Topics.md"
+    ],
+    "Automation Purposes": [
+      "Automated Systems.md",
+      "Artificial Intelligence.md",
+      "UI Aesthetics.md",
+      "Data Analysis.md",
+      "summary-test-note.md"
+    ],
+    "Algorithms": [
+      "Artificial Intelligence.md",
+      "Data Analysis.md",
+      "test.md",
+      "More Tech Topics.md"
+    ],
+    "Frontend": [
+      "Full-Stack Development.md",
+      "Data Analysis.md"
+    ],
+    "Backend": [
+      "Full-Stack Development.md",
+      "UI Aesthetics.md"
+    ],
+    "Complex Application": [
+      "Full-Stack Development.md",
+      "UI Aesthetics.md"
+    ],
+    "React": [
+      "Full-Stack Development.md"
+    ],
+    "Firebase": [
+      "Full-Stack Development.md"
+    ],
+    "Designers": [
+      "UI Aesthetics.md"
+    ],
+    "Proper design heuristics": [
+      "UI Aesthetics.md",
+      "Data Analysis.md"
+    ],
+    "Statistical Tests": [
+      "Data Analysis.md",
+      "test.md"
+    ],
+    "Data Analysis": [
+      "Data Analysis.md",
+      "test.md",
+      "More Tech Topics.md"
+    ],
+    "Machine Learning": [
+      "Data Analysis.md",
+      "test.md",
+      "More Tech Topics.md",
+      "summary-test-note.md"
+    ],
+    "Significance": [
+      "Data Analysis.md"
+    ],
+    "Concept A": [
+      "Note about Tech Topics.md"
+    ],
+    "Concept B": [
+      "Note about Tech Topics.md"
+    ],
+    "Large Language Models": [
+      "More Tech Topics.md",
+      "summary-test-note.md"
+    ],
+    "Text Summarization": [
+      "More Tech Topics.md",
+      "summary-test-note.md"
+    ],
+    "Chatbots": [
+      "More Tech Topics.md",
+      "summary-test-note.md"
+    ],
+    "Natural Language Processing": [
+      "More Tech Topics.md"
+    ],
+    "Coding Assistants": [
+      "summary-test-note.md"
+    ]
+  },
+  "projects": {},
+  "daily": {}
+}

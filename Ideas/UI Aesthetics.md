@@ -1,0 +1,9 @@
+- Nowadays, designers rely on the work of others to determine what theirs should look like
+- The reliance of AI tools to make mockups results in uis that look like "AI slop"
+- Everything needs to be tailored for the user base to fit their needs
+- Proper design heuristics need to be used
+- related: [[AI Systems]]
+- related: [[Automated Systems]]
+- related: [[Designers]]
+- related: [[Complex Application]]
+- related: [[Libraries]]

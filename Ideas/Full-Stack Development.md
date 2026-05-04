@@ -1,0 +1,7 @@
+-  consists of creating both a frontend and a backend and linking them together
+- this often forms a complex application
+- common stacks for this include react, firebase, and supabase, 
+- related: [[Frontend]]
+- related: [[Complex Application]]
+- related: [[React]]
+- related: [[Firebase]]

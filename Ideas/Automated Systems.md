@@ -1,0 +1,7 @@
+-  Automated systems are typically build using python 
+- This is because of the capable libraries that the language provides
+- These days, a lot of different AI systems are being used for automation purposes as well
+- related: [[Automated Systems]]
+- related: [[Python]]
+- related: [[AI Systems]]
+- related: [[Libraries]]
